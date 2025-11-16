@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Liste des abonnements</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <h3>Liste des abonnements</h3>
+
+    <table id="abonnementTable">
+      <thead>
+        <tr>
+          <th>Numéro</th>
+          <th>Le</th>
+          <th>Adhérent</th>
+          <th>CSP</th>
+          <th>Adhésion</th>
+          <th>Montant</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="button-container">
+      <button class="btn btn-detail" id="btnDetail">Détail</button>
+      <button class="btn btn-add" id="btnAdd">Ajouter</button>
+      <button class="btn btn-edit" id="btnEdit">Modifier</button>
+      <button class="btn btn-delete" id="btnDelete">Supprimer</button>
+    </div>
+    <script type="module" src="../controleur/abo_liste.js"></script>
+  </body>
+</html>

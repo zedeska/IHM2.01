@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Liste des abonnements</title>
+  <link rel="stylesheet" href="./css/abo.css">
+</head>
+<body>
+
+  <h3 id="titre">Modification d'un abonnement</h3>
+
+  <div>
+
+    <h3 class="section_title">IDENTIFICATION</h3>
+    <p id="errId" class="error" hidden ></p>
+
+    <div class="content container">
+      <label for="num_abo">Numéro</label>
+      <input type="number" id="numAbo">
+      
+      <label for="date" class="margin-left">Le</label>
+      <input type="date" id="date"> <br><br>
+
+      <label for="commentaire" class="margin-left">Commentaire</label>
+      <input type="text" id="commentaire">
+    </div>
+
+    <h3 class="section_title">ADHERENT</h3>
+    <p id="errAdh" class="error" hidden ></p>
+
+    <div class="content-adh row-gap">
+      <div id="divNumAdh">
+        <label for="num_adh">Numéro</label>
+        <input type="text" id="numAdh">
+      </div>
+    
+      <div id="infosAdh" hidden>
+        <div id="adh">
+          <p>Adhérent :</p>
+          <p id="identiteAdh"></p>
+          <p id="mailAdh"></p>
+          <p id="addrAdh"></p>
+        </div>
+
+        <div id="csp">
+          <p>Catégorie socioprofessionnelle :</p>
+          <p id="professionAdh"></p>
+        </div>
+      </div>
+      
+    </div>
+
+    <h3 class="section_title">ADHESION</h3>
+    <p id="errAdhsion" class="error" hidden ></p>
+
+    <div id="aboThemeDiv" class="container">
+      <table id="aboThemeTable">
+        <thead>
+          <tr>
+            <th colspan="4">Total : <span id="total">0</span>€</th>
+          </tr>
+          <tr>
+            <th>Libellé</th>
+            <th>Tarif de base</th>
+            <th>Version Papier</th>
+            <th>Montant</th>
+          </tr>
+        </thead>
+        <tbody id="adhesion_table_body">
+        </tbody>
+      </table>
+
+      <div class="button-container" id="divBtnTheme">
+        <button id="btnThemeAjouter" class="btn btn-add">Ajouter</button>
+        <button id="btnThemeModifier" class="btn btn-add">Modifier</button>
+        <button id="btnThemeSupprimer" class="btn btn-delete">Supprimer</button>
+      </div>
+    </div>
+
+    <div id="aboEdit" hidden>
+      <p class="section_subtitle">Choisir un thème dans la liste</p>
+
+      <div class="row-gap">
+        <select id="listAboEdit">
+        </select>
+
+        <div>
+          <label for="chkEditPapier">Version papier ?</label>
+          <input type="checkbox" id="chkEditPapier"> <br><br>
+          <button class="unset" id="btnEditValider" class="img-btn"><img src="images/valider.png" alt=""></button>
+          <button class="unset" id="btnEditAnnuler" class="img-btn"><img src="images/annuler.png" alt=""></button>
+        </div>
+      </div>
+    </div>
+
+    <div id="aboAjout" hidden>
+      <p class="section_subtitle">Choisir un thème dans la liste</p>
+
+      <div class="row-gap">
+        <select id="listAboAjout">
+        </select>
+
+        <div>
+          <label for="chkAjoutPapier">Version papier ?</label>
+          <input type="checkbox" id="chkAjoutPapier"> <br><br>
+          <button class="unset" id="btnAjoutValider" class="img-btn"><img src="images/valider.png" alt=""></button>
+          <button class="unset" id="btnAjoutAnnuler" class="img-btn"><img src="images/annuler.png" alt=""></button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="button-container" id="divBtnValider">
+    <button id="btnValider" class="btn btn-add">Valider</button>
+    <button id="btnAnnuler" class="btn btn-delete">Annuler</button>
+  </div>
+
+  <div class="button-container" id="divBtnRetour" style="display: none;">
+    <button id="btnRetour" class="btn btn-add">Retour</button>
+  </div>
+
+  <script type="module" src="../controleur/abo_edit.js"></script>
+</body>
+</html>

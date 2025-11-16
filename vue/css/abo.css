@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+  
+  h3 {
+    background-color: #444;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: white;
+    padding: 2px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+  
+  table th,
+  table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+  }
+  
+  .button-container {
+    justify-content: end;
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+  }
+  
+  button.btn {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+  }
+  
+  .btn-add {
+    background-color: limegreen;
+    color: white;
+  }
+  
+  .btn-delete {
+    background-color: red;
+    color: white;
+  }
+  
+  
+  .section_title {
+    color: white;
+    background-color: #444;
+    width: 50%;
+    padding: 5px;
+  }
+  
+  .content {
+    margin-left: 25px;
+  }
+
+  .container {
+    width: 60%;
+  }
+
+  .margin-left {
+    margin-left: 10%;
+  }
+
+  .row-gap {
+    display: flex;
+    gap: 10%;
+  }
+
+  #numAdh {
+    max-height: 15px;
+  }
+
+  .unset {
+    all: unset;
+  }
+
+#infosAdh {
+  display: none;
+}
+
+#adh {
+  grid-column: 1;
+  margin-right: 35px;
+}
+
+#csp {
+  grid-column: 2;
+}
+
+.content-adh {
+    margin-left: 25px;
+    width: 80%;
+  }
+
+  #divNumAdh > input {
+    width: 20%;
+  }
+
+  .error {
+    color: red;
+  }
